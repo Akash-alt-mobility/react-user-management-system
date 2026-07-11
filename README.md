@@ -1,12 +1,123 @@
-# React + Vite
+# React User Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive User Management System built using **React**, **Context API**, **React Router**, **Axios**, and the **DummyJSON API**. The application allows users to view, search, add, edit, and delete user records through a clean and interactive interface.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
 
-## Expanding the ESLint configuration
+- View all users
+- Search users (Server-side Search)
+- Add a new user
+- Edit existing user details
+- Delete a user
+- View detailed user information
+- Loader while fetching data
+- Error handling
+- Toast notifications
+- Reusable components
+- Context API for state management
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## Tech Stack
+
+- React
+- Vite
+- React Router DOM
+- Axios
+- Context API
+- React Toastify
+- DummyJSON API
+
+---
+
+## Project Structure
+
+```text
+src
+│
+├── components
+│   ├── Navbar.jsx
+│   ├── UserCard.jsx
+│   ├── UserForm.jsx
+│   ├── SearchBar.jsx
+│   ├── Loader.jsx
+│   └── Error.jsx
+│
+├── context
+│   └── UserContext.jsx
+│
+├── pages
+│   ├── Home.jsx
+│   ├── AddUser.jsx
+│   ├── EditUser.jsx
+│   └── UserDetails.jsx
+│
+├── services
+│   └── api.js
+│
+├── App.jsx
+└── main.jsx
+```
+
+---
+
+## Installation
+
+Clone the repository
+
+```bash
+git clone https://github.com/Akash-alt-mobility/react-user-management-system.git
+```
+
+Go inside the project
+
+```bash
+cd react-user-management-system
+```
+
+Install dependencies
+
+```bash
+npm install
+```
+
+Run the project
+
+```bash
+npm run dev
+```
+
+---
+
+## Features Implemented
+
+- CRUD Operations
+- Dynamic Routing
+- Context API
+- Server-side Search
+- Debounced Search
+- Loading Indicator
+- Error Handling
+- Reusable Form Component
+- Toast Notifications
+
+---
+
+## Future Improvements
+
+- Pagination
+- Authentication
+- Real Backend (Node.js + MongoDB)
+- Sorting Users
+- Dark Mode
+- Responsive UI Improvements
+
+---
+
+## Author
+
+**Akash Tiger**
+
+GitHub: https://github.com/Akash-alt-mobility
