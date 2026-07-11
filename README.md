@@ -1,5 +1,13 @@
 # React User Management System
 
+## 🌐 Live Demo
+
+https://react-user-management-system-nu.vercel.app
+
+## 📂 GitHub Repository
+
+https://github.com/Akash-alt-mobility/react-user-management-system
+
 A responsive User Management System built using **React**, **Context API**, **React Router**, **Axios**, and the **DummyJSON API**. The application allows users to view, search, add, edit, and delete user records through a clean and interactive interface.
 
 ---
